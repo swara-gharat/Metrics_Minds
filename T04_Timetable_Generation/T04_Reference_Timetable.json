@@ -1,0 +1,86 @@
+{
+  "A": {
+    "Monday": [
+      "SE|F5|R101|LECTURE",
+      "ML|F4|R101|LECTURE",
+      "CN|F2|R101|LECTURE",
+      "DS|F1|R101|LECTURE",
+      "CN|F2|L101|PRACTICAL",
+      "CN|F2|L101|PRACTICAL"
+    ],
+    "Tuesday": [
+      "DS|F1|R101|LECTURE",
+      "FREE",
+      "CN|F2|R101|LECTURE",
+      "ML|F4|R101|LECTURE",
+      "DS|F1|L101|PRACTICAL",
+      "DS|F1|L101|PRACTICAL"
+    ],
+    "Wednesday": [
+      "FREE",
+      "PC|F6|R101|LECTURE",
+      "DBMS|F3|R101|LECTURE",
+      "DS|F1|R101|LECTURE",
+      "SE|F5|R101|LECTURE",
+      "FREE"
+    ],
+    "Thursday": [
+      "CN|F2|R101|LECTURE",
+      "ML|F4|L101|PRACTICAL",
+      "ML|F4|L101|PRACTICAL",
+      "DBMS|F3|R101|LECTURE",
+      "PC|F6|R101|LECTURE",
+      "FREE"
+    ],
+    "Friday": [
+      "ML|F4|R101|LECTURE",
+      "FREE",
+      "DBMS|F3|R101|LECTURE",
+      "DBMS|F3|L101|PRACTICAL",
+      "DBMS|F3|L101|PRACTICAL",
+      "SE|F5|R101|LECTURE"
+    ]
+  },
+  "B": {
+    "Monday": [
+      "FREE",
+      "DS|F1|L101|PRACTICAL",
+      "DS|F1|L101|PRACTICAL",
+      "CN|F2|R102|LECTURE",
+      "FREE",
+      "DS|F1|R102|LECTURE"
+    ],
+    "Tuesday": [
+      "FREE",
+      "DBMS|F3|R102|LECTURE",
+      "SE|F5|R102|LECTURE",
+      "DS|F1|R102|LECTURE",
+      "FREE",
+      "ML|F4|R102|LECTURE"
+    ],
+    "Wednesday": [
+      "CN|F2|R102|LECTURE",
+      "DBMS|F3|R102|LECTURE",
+      "SE|F5|R102|LECTURE",
+      "DBMS|F3|L101|PRACTICAL",
+      "DBMS|F3|L101|PRACTICAL",
+      "ML|F4|R102|LECTURE"
+    ],
+    "Thursday": [
+      "ML|F4|R102|LECTURE",
+      "PC|F6|R102|LECTURE",
+      "DBMS|F3|R102|LECTURE",
+      "DS|F1|R102|LECTURE",
+      "ML|F4|L101|PRACTICAL",
+      "ML|F4|L101|PRACTICAL"
+    ],
+    "Friday": [
+      "CN|F2|R102|LECTURE",
+      "CN|F2|L101|PRACTICAL",
+      "CN|F2|L101|PRACTICAL",
+      "SE|F5|R102|LECTURE",
+      "PC|F6|R102|LECTURE",
+      "FREE"
+    ]
+  }
+}

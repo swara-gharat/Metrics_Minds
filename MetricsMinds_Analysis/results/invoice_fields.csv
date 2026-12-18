@@ -1,0 +1,4 @@
+Agent,correct_fields,field_accuracy,expected_fields
+ChatGPT,1524.000000,99.934426,1525
+Claude,1525.000000,100.000000,1525
+Gemini,1510.000000,99.016393,1525
